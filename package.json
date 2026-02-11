@@ -1,6 +1,7 @@
 {
   "name": "solar-chat",
   "version": "1.0.0",
+
   "dependencies": {
     "@vercel/node": "^2.15.3",
     "socket.io": "^4.7.2",
@@ -11,7 +12,7 @@
     "cookie-parser": "^1.4.6"
   },
   "scripts": {
-    "dev": "vercel dev",
+    "dev": "node server.js",
     "deploy": "vercel deploy --prod"
   }
 }
